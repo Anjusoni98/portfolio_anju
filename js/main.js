@@ -2,6 +2,7 @@ const PAGE = document.body.dataset.page || "home";
 const WA = "https://wa.me/919351498696";
 const MAIL = "anjujoshi038@gmail.com";
 const PHONE = "+91 9351498696";
+const LINKEDIN = "https://www.linkedin.com/in/anju-soni-583419280/";
 
 const ICONS = {
   arrow: '<svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg>',
@@ -67,6 +68,7 @@ function footerHTML() {
           <div>
             <h4>Get in touch</h4>
             <a href="${WA}">WhatsApp</a>
+            <a href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>
             <a href="tel:+919351498696">${PHONE}</a>
             <a href="mailto:${MAIL}">${MAIL}</a>
             <a href="assets/Anju_Soni_Resume.pdf" download>Download resume</a>
