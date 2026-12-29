@@ -1,5 +1,7 @@
-# portfolio_anju
+# Anju Soni — Flutter Developer Portfolio
 
-Portfolio website for Anju Soni, Flutter and iOS developer.
+Portfolio website for Anju Soni, a senior Flutter and iOS developer.
 
-Open `index.html` to view the site.
+Live site: https://portfolioanju.vercel.app/
+
+GitHub Pages: https://anjusoni98.github.io/portfolio_anju/

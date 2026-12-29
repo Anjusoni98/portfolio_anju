@@ -40,7 +40,7 @@ function footerHTML() {
       <div class="wrap">
         <div class="fm">
           <a class="logo" href="index.html"><span class="mark">AS</span><span>ANJU <b>SONI</b></span></a>
-          <p class="lead">Senior mobile application developer building Flutter and iOS products that stay fast under real traffic.</p>
+          <p class="lead">Anju Soni is a senior Flutter developer building iOS and Android products that stay fast under real traffic.</p>
         </div>
         <div class="fg">
           <div>
